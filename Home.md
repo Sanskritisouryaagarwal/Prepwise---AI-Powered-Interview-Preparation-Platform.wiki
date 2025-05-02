@@ -8,6 +8,9 @@ Prepwise is your personalized AI-driven solution to mock interviews, built to he
 ## 🚀 Project Overview
 Prepwise is more than a project—it's a step towards the future of intelligent learning systems. By combining voice interaction, artificial intelligence, and sleek design, it aims to deliver a smart and immersive interview practice experience. 
 
+
+![Untitled design](https://github.com/user-attachments/assets/a03d07bd-cbda-4c21-bcb4-ddc0fa3e07d6)
+
 This platform enables:
 - Real-time AI-powered mock interviews
 - Voice interaction via Vapi AI agents
